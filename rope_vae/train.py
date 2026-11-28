@@ -53,7 +53,7 @@ def run_epoch(loader, training):
 Path("checkpoints").mkdir(exist_ok=True)
 Path("results").mkdir(exist_ok=True)
 
-epochs = 15
+epochs = 25
 history = []
 best_loss = float("inf")
 start = time.perf_counter()
