@@ -1,0 +1,7 @@
+source_image,windows,coverage,mean_score,max_score
+coreoutM_53.png,56,100.0,708.07184,899.3325
+coreoutSL_108.png,110,100.0,585.6615,765.87177
+coreoutM_94.png,90,100.0,602.92255,835.00183
+coreoutSN_168.png,72,100.0,611.0984,779.0548
+normal_1308.png,210,100.0,460.95166,628.47705
+normal_1281.png,182,100.0,467.80396,642.46606

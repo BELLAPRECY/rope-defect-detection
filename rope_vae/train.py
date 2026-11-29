@@ -18,11 +18,11 @@ val = RopeDataset("data/val")
 # Use only normal patches for validation loss
 val.labels = val.labels[val.labels["label"] == 0].reset_index(drop=True)
 
-train_loader = DataLoader(train, batch_size=64, shuffle=True)
-val_loader = DataLoader(val, batch_size=64, shuffle=False)
+train_loader = DataLoader(train, batch_size=32, shuffle=True)
+val_loader = DataLoader(val, batch_size=32, shuffle=False)
 
 # Model and optimizer
-model = VAE(latent_dim=64)
+model = VAE(latent_dim=32)
 optimizer = torch.optim.Adam(model.parameters(), lr=0.001)
 
 # Training and validation function

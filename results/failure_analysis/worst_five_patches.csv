@@ -1,0 +1,6 @@
+file,label,mask,source_image,group,x,y,scale,vae_score,pca_score,category,error_type
+images/test_01690.jpg,1,masks/test_01690.png,coreoutSL_204.png,coreoutSL,279,80,0.2037,610.6138305664062,501.6955676590486,Defect,Potential false negative
+images/test_01565.jpg,1,masks/test_01565.png,coreoutH_65.png,coreoutH,162,110,0.1809,610.8099975585938,471.7860789443448,Defect,Potential false negative
+images/test_00124.jpg,1,masks/test_00124.png,coreoutSL_205.png,coreoutSL,289,85,0.2083,620.7275390625,501.35692274346957,Defect,Potential false negative
+images/test_02224.jpg,0,,coreoutSL_215.png,coreoutSL,215,34,0.173,981.6544189453125,648.6896890774425,Clean,Potential false positive
+images/test_00366.jpg,0,,coreoutN_41.png,coreoutN,227,42,0.1774,980.60546875,635.8062591045657,Clean,Potential false positive

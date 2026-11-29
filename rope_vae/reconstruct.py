@@ -8,7 +8,7 @@ from .model import VAE
 
 
 # Load trained model
-model = VAE(latent_dim=64)
+model = VAE(latent_dim=32)
 model.load_state_dict(torch.load("checkpoints/best_vae.pt"))
 model.eval()
 

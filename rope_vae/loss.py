@@ -7,11 +7,11 @@ from rope_vae.model import VAE
 def vae_loss(reconstruction, x, mu, logvar):
 
     # Reconstruction loss
-    recon_loss = F.mse_loss(
+    recon_loss = F.l1_loss(
         reconstruction,
         x,
         reduction="sum"
-    ) / x.size(0)
+    ) 
 
     # KL divergence
     kl_loss = -0.5 * torch.sum(
@@ -25,7 +25,7 @@ def vae_loss(reconstruction, x, mu, logvar):
     kl_loss = kl_loss / batch_size
 
     # Negative ELBO
-    total_loss = recon_loss + 0.5 * kl_loss
+    total_loss = recon_loss + 0.1 * kl_loss
 
     return total_loss, recon_loss, kl_loss
 
@@ -33,7 +33,7 @@ if __name__ == "__main__":
 
     from model import VAE
 
-    model = VAE(latent_dim=64)
+    model = VAE(latent_dim=32)
 
     x = torch.rand(32, 3, 64, 128)
 
