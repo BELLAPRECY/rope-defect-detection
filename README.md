@@ -489,3 +489,11 @@ The rope patch dataset and task brief were provided by CAPE Robotics Lab at the 
 Dataset repository:
 
 https://github.com/caperobotics/rope-patches-data
+
+## Final Report
+
+The final report presents the methodology, VAE architecture,
+experimental results, PCA comparison, anomaly heatmaps,
+failure analysis and conclusions.
+
+
